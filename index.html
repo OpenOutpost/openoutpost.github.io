@@ -14,13 +14,15 @@
 <link rel="canonical" href="https://openoutpost.github.io/">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
 <script src="latest.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <div class="hero">
 <header class="in"><a class="name" href="/"><img src="img/icon.svg" alt="" width="38" height="38">OpenOutpost</a>
-<nav aria-label="Main"><a href="#runners">How news travels</a><a href="#inside">What is in it</a><a href="#pi">Raspberry Pi</a><a href="#download">Download</a><a href="https://github.com/emilyastranova/OpenOutpost">GitHub</a></nav></header>
+<nav aria-label="Main"><a href="#runners">How news travels</a><a href="#inside">What is in it</a><a href="#pi">Raspberry Pi</a><a href="#download">Download</a><a href="https://github.com/emilyastranova/OpenOutpost">GitHub</a></nav>
+<button type="button" class="theme" data-theme hidden data-moon="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" data-sun="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d=""/></svg></button></header>
 <div class="say in"><h1>A library and a notice board that work without the Internet</h1>
 <p>OpenOutpost is one free program. Run it on almost any computer, and everyone in range can read Wikipedia, ask for help, find a well on the map, and take copies home on their phone.</p>
 <p class="do"><a class="button main" href="#download">Download<span data-version></span></a> <a class="button" href="https://github.com/emilyastranova/OpenOutpost">See the source</a></p></div>
@@ -31,7 +33,7 @@
 <g fill="none" stroke="var(--roof)" stroke-width="4"><path d="m1056 142 26-19 26 19"/></g><path fill="var(--wall)" d="M1062 140l20-14 20 14v22h-40z"/><path fill="var(--blaze)" d="M1078 144h8v18h-8z"/>
 <path stroke="var(--wall)" stroke-width="2.5" d="M1101 134V96m-8 6 8-6 8 6"/>
 <path fill="var(--mid)" d="M0 286c110-52 230-46 330-22s180 44 300 2 190-62 300-30 200 58 510-18V520H0z"/>
-<path fill="none" stroke="var(--blaze)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11" d="M1082 166c-10 40-90 40-128 72s-20 52-92 62-250 10-330 40-160 30-196 16"/>
+<path fill="none" stroke="var(--blaze)" class="far-trail" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11" d="M1082 166c-10 40-90 40-128 72s-20 52-92 62-250 10-330 40-160 30-196 16"/>
 <g fill="var(--near)"><use href="#tree" x="96" y="262"/><use href="#tree" x="128" y="256" /><use href="#tree" x="1210" y="252"/><use href="#tree" x="1246" y="246"/><use href="#tree" x="1330" y="232"/><use href="#tree" x="790" y="246"/></g>
 <path fill="var(--near)" d="M0 372c150-46 260-32 380-14s230 26 360 2 260-60 390-34 200 40 310 14V520H0z"/>
 <g><path fill="none" stroke="var(--roof)" stroke-width="8" d="m258 322 66-48 66 48"/><path fill="var(--wall)" d="M274 318l50-36 50 36v46H274z"/><path fill="var(--blaze)" d="M314 322h20v42h-20z"/><path stroke="var(--wall)" stroke-width="4" d="M366 306v-78m-13 10 13-10 13 10"/></g>
@@ -90,5 +92,5 @@ sudo ./openoutpost-*-linux-arm setup</code></pre><p>It starts the outpost with t
 <p>Go through the <a href="https://github.com/emilyastranova/OpenOutpost/blob/main/docs/FIELD-TEST.md">field test</a> with your own devices, and <a href="https://github.com/emilyastranova/OpenOutpost/issues">tell the project</a> what happened. Bug reports, translations, plugins and lessons are all <a href="https://github.com/emilyastranova/OpenOutpost/blob/main/CONTRIBUTING.md">welcome</a>.</p></div></div></section>
 </main>
 <footer><div class="in"><ul><li><a href="https://github.com/emilyastranova/OpenOutpost">Source</a></li><li><a href="https://github.com/emilyastranova/OpenOutpost/tree/main/docs">All guides</a></li><li><a href="https://github.com/emilyastranova/OpenOutpost/blob/main/docs/PLUGINS.md">Plugins</a></li><li><a href="https://github.com/emilyastranova/OpenOutpost/blob/main/docs/API.md">API</a></li><li><a href="https://github.com/emilyastranova/OpenOutpost/security">Report a security problem</a></li></ul>
-<p>OpenOutpost is free software under the MIT license. This page uses no cookies or trackers. Its one script asks GitHub for the newest version.</p><p>Pictures show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, and text from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></div></footer>
+<p>OpenOutpost is free software under the MIT license. This page uses no cookies or trackers. Its scripts only ask GitHub for the newest version and remember light or dark.</p><p>Pictures show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, and text from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></div></footer>
 </body></html>
