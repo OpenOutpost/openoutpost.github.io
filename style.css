@@ -47,9 +47,6 @@ td code{color:var(--mute);font-size:.88rem;white-space:nowrap}
 pre{background:var(--pine);color:var(--on-pine);padding:1rem 1.2rem;border-radius:6px;overflow-x:auto;font-size:.95rem}code{font-family:ui-monospace,'DejaVu Sans Mono',Menlo,Consolas,monospace}
 .honest{border-left:0;background:var(--sheet);padding:clamp(20px,3vw,36px);border-radius:8px}.honest li{margin:.45rem 0}
 footer{background:var(--front);color:#dbe6de;padding-block:40px;--link:#ffd971;font-size:.95rem}footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;padding:0;margin:0 0 1rem}footer a{display:inline-block;padding:.4rem 0}footer p{color:#a9bbb0}
-.walk{animation:walk 40s ease-in-out infinite alternate}@keyframes walk{from{transform:translate(0,0)}to{transform:translate(118px,-13px)}}
-.l{animation:swing .55s ease-in-out infinite alternate}.r{animation:swing .55s ease-in-out infinite alternate-reverse}@keyframes swing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
-@media(prefers-reduced-motion:reduce){.walk{animation:none}.l{animation:none;transform:rotate(-20deg)}.r{animation:none;transform:rotate(20deg)}}
 @media(max-width:860px){.two,.two.turn{grid-template-columns:minmax(0,1fr)}.two.turn>:first-child{order:0}.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{columns:1}}
 @media(max-width:560px){.pics{grid-template-columns:minmax(0,1fr)}td,th{padding:.7rem .6rem}header .name{width:100%}header{padding-block:14px 0}nav{gap:0 1.1rem}nav a{padding:.35rem 0;font-size:.98rem}.say{padding-top:26px}.say p{font-size:1.05rem}.do{gap:.6rem}.button{padding:.6rem .9rem}.scene{height:300px}}
 @media print{.scene,nav,.do{display:none}body{background:#fff}}
